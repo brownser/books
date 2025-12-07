@@ -1119,6 +1119,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [📕 The Quantum and the Lotus: A Journey to the Frontiers Where Science and Buddhism Meet (2000)](https://www.goodreads.com/book/show/222652.The_Quantum_and_the_Lotus)
 - [📕 Journey of souls: case studies of life between lives (1994)](https://www.goodreads.com/book/show/104979.Journey_of_Souls)
+- [📖 The Ultimate Journey (1994)](https://archive.org/details/the-ultimate-journey) - Robert Monroe's final exploration of out-of-body experiences, charting the area beyond the limits of the physical world.
 
 ## Startups
 
