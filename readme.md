@@ -1119,6 +1119,9 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [📕 The Quantum and the Lotus: A Journey to the Frontiers Where Science and Buddhism Meet (2000)](https://www.goodreads.com/book/show/222652.The_Quantum_and_the_Lotus)
 - [📕 Journey of souls: case studies of life between lives (1994)](https://www.goodreads.com/book/show/104979.Journey_of_Souls)
+- [📕 Ultimate Journey (1994)](https://www.goodreads.com/book/show/347883.Ultimate_Journey)
+- [📕 Far Journeys (1985)](https://www.goodreads.com/book/show/347884.Far_Journeys)
+- [📕 Journeys Out of the Body (1971)](https://www.goodreads.com/book/show/347882.Journeys_Out_of_the_Body)
 
 ## Startups
 
